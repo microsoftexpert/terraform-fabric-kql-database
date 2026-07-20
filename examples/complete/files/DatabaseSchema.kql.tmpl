@@ -1,0 +1,3 @@
+.create table RawTelemetry (Timestamp: datetime, DeviceId: string, Payload: dynamic)
+
+.create table RawTelemetry ingestion json mapping 'RawTelemetryMapping' '[{"column":"Timestamp","path":"$.timestamp"},{"column":"DeviceId","path":"$.deviceId"},{"column":"Payload","path":"$.payload"}]'
